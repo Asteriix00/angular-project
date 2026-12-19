@@ -1,0 +1,10 @@
+<form (ngSubmit)="onSubmit()">
+  <input type="email" name="email" [ngModel]="email()" (ngModelChange)="email.set($event)" />
+
+  <input type="text" name="name" [ngModel]="name()" (ngModelChange)="name.set($event)" />
+</form>
+
+<div>
+  <p>Email : {{ email() }}</p>
+  <p>Name : {{ name() }}</p>
+</div>

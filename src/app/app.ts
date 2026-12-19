@@ -5,13 +5,17 @@ import { About } from './about/about';
 import { Header } from './header/header';
 import { TaskList } from './task-list/task-list';
 import { Catalogue } from './catalogue/catalogue';
+import { UserForm, UserFormData } from './user-form/user-form';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Home, About, Header, TaskList, Catalogue],
+  imports: [RouterOutlet, Home, About, Header, TaskList, Catalogue, UserForm],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
 })
 export class App {
   protected readonly title = signal('example-01');
+  userName = signal<string>('');
+  handleFormSubmit(data: UserFormData): void {
+  }
 }
