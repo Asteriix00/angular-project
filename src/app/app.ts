@@ -6,10 +6,11 @@ import { Header } from './header/header';
 import { TaskList } from './task-list/task-list';
 import { Catalogue } from './catalogue/catalogue';
 import { UserForm, UserFormData } from './user-form/user-form';
+import { PersonList } from './person-list/person-list';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Home, About, Header, TaskList, Catalogue, UserForm],
+  imports: [RouterOutlet, Home, About, Header, TaskList, Catalogue, UserForm, PersonList],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
